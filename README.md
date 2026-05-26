@@ -1,4 +1,4 @@
-🌐 Select Language / [日本語 🇯🇵 ](https://github.com/HayatoHongo/EveryonesLLM/tree/ja) | [中文 🇨🇳](README.chinese.md)
+🌐 Select Language / [日本語 🇯🇵](README.japanese.md) | [中文 🇨🇳](README.chinese.md)
 
 # ![colab-badge.svg)](assets/colab-badge.svg) Build LLM on Google Colab from scratch
 
