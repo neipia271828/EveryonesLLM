@@ -1,0 +1,150 @@
+🌐 言語を選択 / [English 🇺🇸](README.md) | [中文 🇨🇳](README.chinese.md)
+
+# ![colab-badge.svg)](assets/colab-badge.svg)EveryonesLLM: ColabでChatGPTのようなAIを作ろう！
+
+![EveryonesLLM_demo.gif](assets/EveryonesLLM_demo.gif)
+
+# [Click-> AI YOU build in Chapter28😘](https://huggingface.co/spaces/HayatoHongoEveryonesAI/EveryonesGPT_SFT)
+
+### 基礎知識（ウォーミングアップ）
+
+一度もMLPやVAEを実装したことがない😥...という方も安心してください！<br>
+ちょっとたいへんですが、このウォーミングアップをやれば準備万端です。<br>
+すでに実装された経験のある方は、メインから始めてください。
+
+| チャプター  | 推定所要時間 | ノートブック  |
+|---|---|---|
+| Chapter 01: MNIST MLP 1        | 2〜3時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_DeepLearning_colab_Chapter01_todo_ja.ipynb) |
+| Chapter 02:  MNIST MLP 2    | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_DeepLearning_colab_Chapter02_todo_ja.ipynb) |
+| Chapter 03:  cVAE | 2〜3時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_DeepLearning_colab_Chapter03_todo_ja.ipynb) |
+
+
+### EveryonesLLM
+
+![WebUI.png](assets/WebUI.png)
+### [Webアプリで進めてみよう！](https://EveryonesAI-v2.created.app/)
+> メールのみでログインできるようになっています。学習進捗を秘密にしたい場合、他人に自分のメールアドレスを教えないでください。
+
+| チャプター  | 推定所要時間 | ノートブック  |
+|---|---|---|
+| Chapter 00: Start Tutorial      | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter00_todo_ja.ipynb) |
+| Chapter 01: Dataloader         | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter01_todo_ja.ipynb) |
+| Chapter 02: TokenEmbedding     | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter02_todo_ja.ipynb) |
+| Chapter 03: PositionEmbedding  | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter03_todo_ja.ipynb) |
+| Chapter 04: EmbeddingModule    | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter04_todo_ja.ipynb) |
+| Chapter 05: LayerNorm          | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter05_todo_ja.ipynb) |
+| Chapter 06: AttentionHead      | 3〜4時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter06_todo_ja.ipynb) |
+| Chapter 07: MultiHeadAttention | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter07_todo_ja.ipynb) |
+| Chapter 08: FeedForward        | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter08_todo_ja.ipynb) |
+| Chapter 09: TransformerBlock   | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter09_todo_ja.ipynb) |
+| Chapter 10: VocabularyLogits   | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter10_todo_ja.ipynb) |
+| Chapter 11: nanoGPT| 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter11_todo_ja.ipynb) |
+| Chapter 12: Trainer            | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter12_todo_ja.ipynb) |
+| Chapter 13: Tokens per second(CPU)    | 1~2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter13_todo_ja.ipynb) |          |
+| Chapter 14: Tokens per second(T4 GPU)     | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter14_todo_ja.ipynb) |          |
+| Chapter 15: Train nanoGPT with GPU    | 0.5〜1時間    | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter15_todo_ja.ipynb) |          |
+| Chapter 16: モデルサイズだけ大きくする          | 0.5 ~ 1 時間 (+ モデル学習 1時間)  | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter16_todo_ja.ipynb) |          |
+| Chapter 17:  データセットを大きくする    | 1〜2時間 (+ モデル学習 1時間) | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter17_todo_ja.ipynb) |          |
+| Chapter 18: tiktoken      | 1〜2時間 (+ モデル学習 1時間)   | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter18_todo_ja.ipynb) |          |
+| Chapter 19: Long Train    | 1〜2時間 (+ モデル学習 **6時間** )  | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter19_todo_ja.ipynb) |          |
+| Chapter 20: 学習率            | 0.5〜1時間   | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter20_todo_ja.ipynb) |          |
+| Chapter 21: Scaling Law       | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter21_todo_ja.ipynb) |          |
+| Chapter 22: TinyStories(メイン) | 1〜2時間   | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter22_main_todo_ja.ipynb) |          |
+| Chapter 22: TinyStories(モデル学習) | 1時間   | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter22_train_todo_ja.ipynb) |          |
+| Chapter 23: RPE(OverSimplified) | 2~3時間   | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter23_todo_ja.ipynb) |          |
+| Chapter 24: RPE(Simplified)        | 1〜2時間 (+ モデル学習 1時間)      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter24_todo_ja.ipynb) |
+| Chapter 25: LR schedule      | 1時間      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter25_todo_ja.ipynb) |
+| Chapter 26: Checkpoint      | 1時間      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter26_todo_ja.ipynb) |
+| Chapter 27: Pretraining        | 0.5時間 (+ モデル学習 **20時間** )      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter27_todo_ja.ipynb) |
+| Chapter 28: Instruction Tuning        | 0.5時間 (+ モデル学習 0.5時間 )      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/todo/Everyones_nanoGPT_colab_Chapter28_todo_ja.ipynb) |
+
+---
+
+## **Tensor Map（テンソル全体図）**
+**下のテンソルマップを自分で作ってみよう！**  
+ヒントもたくさん用意しているので安心してください。  
+[CanvaでnanoGPTモデルのフル解像度Tensor Mapを見る](https://www.canva.com/design/DAGskS8QP6k/1zs7IklaMrB_LncHn2I8pA/edit?utm_content=DAGskS8QP6k&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+![Everyones TensorMap](assets/Everyones_nanoGPT_TensorMap_answer.png)
+
+---
+
+## **前提知識・スキル**
+
+**理解してほしいこと**  
+- 行列の掛け算と足し算  
+- 平均値と分散  
+- ResNetの残差接続（residual connection）  
+- Word2Vectorの仕組み  
+
+---
+
+## **開発環境について**
+
+セットアップの手間を減らすため、サンプルはGoogle Colab上で動かしてください。進捗管理したい場合はVS Codeをお勧めします。このリポジトリをforkして自分のPCにcloneし、<a href="https://marketplace.visualstudio.com/items?itemName=Google.colab">Google Colab拡張機能</a>をインストールしてください。
+
+Select Kernel > Colab > New Colab Server > CPU(Chapter13まで) or GPU(Chapter14から) > MyColab(任意で名称記入) > Enterキー 
+
+---
+
+## **解答**
+
+| チャプター                                 | 推定所要時間                   | ノートブック                                                                                                                                                                                                                           |
+| ------------------------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Chapter 00: Start Tutorial      | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter00_answer_ja.ipynb) |
+| Chapter 01: Dataloader         | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter01_answer_ja.ipynb) |
+| Chapter 02: TokenEmbedding     | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter02_answer_ja.ipynb) |
+| Chapter 03: PositionEmbedding  | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter03_answer_ja.ipynb) |
+| Chapter 04: EmbeddingModule    | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter04_answer_ja.ipynb) |
+| Chapter 05: LayerNorm          | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter05_answer_ja.ipynb) |
+| Chapter 06: AttentionHead      | 3〜4時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter06_answer_ja.ipynb) |
+| Chapter 07: MultiHeadAttention | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter07_answer_ja.ipynb) |
+| Chapter 08: FeedForward        | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter08_answer_ja.ipynb) |
+| Chapter 09: TransformerBlock   | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter09_answer_ja.ipynb) |
+| Chapter 10: VocabularyLogits   | 0.5〜1時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter10_answer_ja.ipynb) |
+| Chapter 11: nanoGPT| 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter11_answer_ja.ipynb) |
+| Chapter 12: Trainer            | 1〜2時間 | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter12_answer_ja.ipynb) |
+| Chapter 13: Tokens per second(CPU)    | 1~2時間                    | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter13_answer_ja.ipynb)       |
+| Chapter 14: Tokens per second(T4 GPU) | 0.5〜1時間                  | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter14_answer_ja.ipynb)       |
+| Chapter 15: Train nanoGPT with GPU    | 0.5〜1時間                  | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter15_answer_ja.ipynb)       |
+| Chapter 16: モデルサイズだけ大きくする             | 0.5 ~ 1 時間 (+ モデル学習 1時間) | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter16_answer_ja.ipynb)       |
+| Chapter 17: データセットを大きくする              | 1〜2時間 (+ モデル学習 1時間)      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter17_answer_ja.ipynb)       |
+| Chapter 18: tiktoken                  | 1〜2時間 (+ モデル学習 1時間)      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter18_answer_ja.ipynb)       |
+| Chapter 19: Long Train                | 1〜2時間 (+ モデル学習 **6時間** ) | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter19_answer_ja.ipynb)       |
+| Chapter 20: 学習率                       | 0.5〜1時間                  | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter20_answer_ja.ipynb)       |
+| Chapter 21: Scaling Law               | 1〜2時間                    | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter21_answer_ja.ipynb)       |
+| Chapter 22: TinyStories(メイン)          | 1〜2時間                    | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter22_main_answer_ja.ipynb)  |
+| Chapter 22: TinyStories(モデル学習)        | 1時間                      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter22_train_answer_ja.ipynb) |
+| Chapter 23: RPE(OverSimplified)        | 2~3時間                     | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter23_answer_ja.ipynb) |
+| Chapter 24: RPE(Simplified)        | 1〜2時間 (+ モデル学習 1時間)      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter24_answer_ja.ipynb) |
+| Chapter 25: LR schedule        | 1時間     | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter25_answer_ja.ipynb) |
+| Chapter 26: Checkpoint        | 1時間     | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter26_answer_ja.ipynb) |
+| Chapter 27: Pretraining        | 0.5時間 (+ モデル学習 **20時間** )      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter27_answer_ja.ipynb) |
+| Chapter 28: Instruction Tuning        | 0.5時間 (+ モデル学習 1時間 )      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Everyones_nanoGPT_colab_Chapter28_answer_ja.ipynb) |
+
+
+**清書前追加**
+
+| チャプター                                 | 推定所要時間                   | ノートブック                                                                                                                                                                                                                           |
+| ------------------------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Chapter 25: RoPE        |                      | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/RoPE_Everyones_nanoGPT_colab_Chapter25_answer_ja.ipynb) |
+| Chapter 26: Pretraining        |       | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Pretraining_Everyones_nanoGPT_colab_Chapter26_answer_ja.ipynb) |
+| Chapter 27: Instruction Tuning        |       | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/Instruction_Tuning_Everyones_nanoGPT_colab_Chapter27_answer_ja.ipynb) |
+| Chapter 28: Vision Pretraining        |       | [![Colabで開く](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neipia271828/EveryonesLLM/blob/main/notebooks/answer/multimodal_Everyones_nanoGPT_colab_Chapter28_answer_ja.ipynb) |
+
+
+## 出典
+
+このチュートリアルは[Andrej KarpathyさんのnanoGPT](https://colab.research.google.com/drive/1JMLa53HDuA-i7ZBmqV7ZnA3c_fvtXnx-?usp=sharing)と[jingyaogongさんのMinimind](https://github.com/jingyaogong/minimind.git)をベースにしています。  
+この場を借りて、心から感謝します。
+
+## 注意
+本プロジェクトはコミュニティベースのオープンソース教育プロジェクトであり、Google社とは全く関係ありません。
+
+## **Project EveryonesLLMについて**
+
+![EveryonesLLM Logo](assets/EveryonesLLM_logo.png)  
+![EveryonesLLM Goal](assets/EveryonesLLM_goal.png)  
+![EveryonesLLM Idea](assets/EveryonesLLM_idea.png)  
+![EveryonesLLM Prerequites](assets/EveryonesLLM_prerequites.png)  
+
